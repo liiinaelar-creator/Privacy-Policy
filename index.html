@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Debt Ledger</title>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600&family=Cairo:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e8eeeb;--paper:#fcfdfc;--ink:#18302a;--muted:#54695f;--cover:#14493a;--rule:#d5e3dc;--margin:#c4453c;--link:#0f6b50}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0e1714;--paper:#15221d;--ink:#e3ede8;--muted:#9db3a9;--cover:#0f382d;--rule:#2a3d35;--margin:#e06a60;--link:#6fd3ae}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.06rem/1.7 "Source Sans 3",system-ui,sans-serif}
+header{background:var(--cover);color:#f3faf6;padding:56px 20px 96px;text-align:center}
+header .ar{font:700 2rem/1.4 Cairo,sans-serif;margin:0;color:#e9cf8a}
+h1{font:700 clamp(2rem,7vw,3rem)/1.15 Bitter,Georgia,serif;margin:8px 0 12px}
+header p{margin:0;opacity:.85}
+main{max-width:760px;margin:-56px auto 40px;background:var(--paper);border-radius:6px;box-shadow:0 18px 40px -24px #0007;position:relative;padding:32px 28px 32px 56px}
+main::before{content:"";position:absolute;top:0;bottom:0;left:36px;width:4px;border-inline:1px solid var(--margin)}
+.intro{margin-top:0;overflow-wrap:anywhere}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px;padding:14px 0;border-block:3px double var(--rule);font-size:.95rem}
+a{color:var(--link);overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+section{padding:22px 0;border-bottom:1px solid var(--rule);scroll-margin-top:12px}
+h2{font:600 1.3rem/1.35 Bitter,Georgia,serif;margin:0 0 10px}
+p{margin:0 0 10px}
+ul{margin:0;padding-left:20px}
+li{margin-bottom:10px}
+li::marker{color:var(--margin)}
+.contact{border-bottom:0}
+.mail{display:inline-block;margin-top:6px;padding:12px 20px;border:2px solid var(--link);border-radius:6px;font-weight:600;text-decoration:none}
+footer{text-align:center;color:var(--muted);font-size:.9rem;padding:0 20px 32px}
+@media (max-width:600px){main{margin-inline:12px;padding:24px 18px 24px 40px}main::before{left:20px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header{background:none;color:#000;padding:0}header .ar{color:#000}main{box-shadow:none;margin:20px 0}nav{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <p class="ar" lang="ar" dir="rtl">دفتر الديون</p>
+  <h1>Privacy Policy</h1>
+  <p>Debt Ledger. Last updated: December 24, 2026</p>
+</header>
+<main>
+<p class="intro">This Privacy Policy describes how the Debt Ledger mobile application ("we", "our", or "the App", package name: com.creditapp.appcredit) collects, uses, and protects your information.</p>
+<nav aria-label="Contents">
+  <a href="#collect">Information</a><a href="#ads">Advertising</a><a href="#third">Third parties</a><a href="#security">Security</a><a href="#retention">Deletion</a><a href="#children">Children</a><a href="#changes">Changes</a><a href="#contact">Contact</a>
+</nav>
+<section id="collect">
+<h2>1. Information We Collect</h2>
+<ul>
+<li><strong>Account Information (Optional):</strong> If you choose to sign in using Google Sign-In or email/password via Firebase Authentication, we collect your email address and unique user ID (UID) strictly to authenticate you and isolate your account data.</li>
+<li><strong>User-Entered Data:</strong> Clients, suppliers, debt transactions, store income/expenses, ledgers, and notes that you enter. If you use Offline Mode, this data stays solely on your device. If you sign in, it is synced to Google Firebase Firestore under your private user ID.</li>
+<li><strong>Device Permissions:</strong>
+<ul>
+<li><strong>Internet Access:</strong> Used for optional Firebase cloud sync and loading Google AdMob ads.</li>
+<li><strong>Biometric/Fingerprint (Optional):</strong> Used solely locally on your device to unlock the app when you enable PIN/Biometric lock. We never collect or transmit biometric data.</li>
+<li><strong>Microphone (Optional):</strong> Used only when you tap the voice search icon, handled by Android's built-in speech recognizer.</li>
+</ul></li>
+</ul>
+</section>
+<section id="ads">
+<h2>2. Advertising (Google AdMob) &amp; Consent (GDPR/UMP)</h2>
+<p>The App uses Google AdMob to display banner and interstitial ads. AdMob may collect device identifiers (such as the Advertising ID) and usage data to serve ads. Users in the European Economic Area (EEA) and supported regions are presented with Google's User Messaging Platform (UMP) consent form and can update their ad privacy choices anytime in Settings.</p>
+<p>Learn more: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></p>
+</section>
+<section id="third">
+<h2>3. Third-Party Services</h2>
+<ul><li>Google Firebase (Authentication &amp; Cloud Firestore)</li><li>Google AdMob &amp; User Messaging Platform (UMP)</li></ul>
+</section>
+<section id="security">
+<h2>4. Data Security &amp; Isolation</h2>
+<p>Each authenticated account is strictly isolated using Firebase UID. Signing out clears local session memory so data is never shared across accounts.</p>
+</section>
+<section id="retention">
+<h2>5. Data Retention &amp; Deletion</h2>
+<p>You can permanently delete all your local and cloud data at any time from inside the App: Settings → Delete &amp; Reset. You may also request account deletion by emailing us.</p>
+</section>
+<section id="children">
+<h2>6. Children's Privacy</h2>
+<p>This App is intended for general business/accounting use and is not directed to children under 13.</p>
+</section>
+<section id="changes">
+<h2>7. Changes to This Policy</h2>
+<p>We may update this Privacy Policy periodically. Updates will be posted on this page with a revised date.</p>
+</section>
+<section id="contact" class="contact">
+<h2>8. Contact Us</h2>
+<p>If you have any questions or data deletion requests, please contact us at:</p>
+<a class="mail" href="mailto:liiina.elar@gmail.com?subject=Debt%20Ledger%20Privacy">liiina.elar@gmail.com</a>
+</section>
+</main>
+<footer>Debt Ledger (com.creditapp.appcredit)</footer>
+</body>
+</html>
